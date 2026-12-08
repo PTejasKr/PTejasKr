@@ -35,14 +35,14 @@ jobs:
           SORT_BY: "created"
         run: python scripts/update_projects.py
 
-      - name: Commit and push changes if README updated
+      - name: Commit and push changes if README or chart updated
         run: |
-          if git diff --quiet README.md; then
-            echo "No changes to README.md"
+          if git diff --quiet README.md assets/tech_usage_chart.svg; then
+            echo "No changes to README.md or tech_usage_chart.svg"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
-          git commit -m "chore: update latest projects"
+          git add README.md assets/tech_usage_chart.svg
+          git commit -m "chore: update latest projects and language chart"
           git push
