@@ -82,7 +82,7 @@ def format_projects_table(repos: list[dict], sort_by: str = "created") -> str:
     for repo in repos:
         name = repo["name"]
         url = repo["html_url"]
-        desc = (repo.get("description") or "No description provided yet.").strip()
+        desc = (repo.get("description") or "—").strip()
         desc = desc.replace("|", "\\|").replace("\n", " ")
         lang = repo.get("language") or "—"
         date_raw = repo.get(date_field) or repo.get("created_at") or ""

@@ -9,116 +9,83 @@
 <br /><br />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=vercel&logoColor=white)](https://interactive-portfolio-six-eta.vercel.app)
-[![OS-26](https://img.shields.io/badge/OS--26-111111?style=flat-square&logo=three.js&logoColor=white)](https://os26-tejaskp.vercel.app)
-[![Bob](https://img.shields.io/badge/Bob%20RAG-111111?style=flat-square&logo=fastapi&logoColor=white)](https://bob-pokedex.vercel.app)
-[![Capsule-v2](https://img.shields.io/badge/Capsule--v2-111111?style=flat-square&logo=githubactions&logoColor=white)](https://capsule-v2.vercel.app)
 [![Pull Shark](https://img.shields.io/badge/Pull%20Shark-38%2B%20Merged%20PRs-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/PTejasKr?tab=achievements)
 [![Email](https://img.shields.io/badge/Email-111111?style=flat-square&logo=gmail&logoColor=white)](mailto:punyaptejaskumar@gmail.com)
 
 </div>
 
-<br />
+---
 
 <img src="./assets/title_focus.svg" height="44" alt="Current Focus" />
 
-<br />
+* **AI & Retrieval:** Low-latency voice and RAG pipelines (`FastAPI`, `LanceDB`, `Groq LPU`)
+* **Systems & Visualization:** Interactive 3D hardware and OS algorithm visualizers (`Three.js`, `WebGL`, `Canvas`)
+* **Automation & Infra:** Autonomous local daemons, edge networking, and CI/CD release intelligence
+* **Web Platforms:** Production full-stack applications (`TypeScript`, `React`, `Next.js`)
 
-* Building low-latency retrieval & voice-enabled AI pipelines (`FastAPI`, `LanceDB`, `Groq LPU`)
-* Engineering interactive 3D hardware & OS algorithm visualizers (`Three.js`, `WebGL`, `Canvas`)
-* Designing autonomous local daemons, edge proxies, and CI/CD release intelligence
-* Full-stack TypeScript & Next.js production web architecture
-
-<br />
+---
 
 <img src="./assets/title_stack.svg" height="44" alt="Tech Stack" />
-
-<br />
 
 ### Languages
 
 <p>
-  <a href="#tech-stack" title="TypeScript — █████████░ 88% (11+ repos: Bob, LataTea, Daayre.ai, Dynamic QR)"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="44" height="44" alt="TypeScript" /></a>&nbsp;
-  <a href="#tech-stack" title="JavaScript — ████████░░ 80% (10+ repos: OS-26, Re-Card, Swacchsetu, 00lens)"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="44" height="44" alt="JavaScript" /></a>&nbsp;
-  <a href="#tech-stack" title="Python — ███████░░░ 74% (9+ repos: Bob RAG, ANDA, Capsule-v2, Re-Card)"><img src="https://skillicons.dev/icons?i=py&theme=dark" width="44" height="44" alt="Python" /></a>&nbsp;
-  <a href="#tech-stack" title="C — ████░░░░░░ 42% (Systems & Algorithms: ccc-3-sem-project, SRMS-Project)"><img src="https://skillicons.dev/icons?i=c&theme=dark" width="44" height="44" alt="C" /></a>&nbsp;
-  <a href="#tech-stack" title="C++ — ███░░░░░░░ 30% (Data Structures & CLI Engines: 00lens)"><img src="https://skillicons.dev/icons?i=cpp&theme=dark" width="44" height="44" alt="C++" /></a>&nbsp;
-  <a href="#tech-stack" title="Go — ███░░░░░░░ 28% (Microservices & Edge Proxies: ANDA)"><img src="https://skillicons.dev/icons?i=go&theme=dark" width="44" height="44" alt="Go" /></a>&nbsp;
-  <a href="#tech-stack" title="Bash — ████░░░░░░ 40% (Build & Container Automation: ANDA, Capsule-v2)"><img src="https://skillicons.dev/icons?i=bash&theme=dark" width="44" height="44" alt="Bash" /></a>&nbsp;
-  <a href="#tech-stack" title="PowerShell — ████░░░░░░ 40% (Windows Automation & Tooling: enhanced-winget, OS-26)"><img src="https://skillicons.dev/icons?i=powershell&theme=dark" width="44" height="44" alt="PowerShell" /></a>
+  <img src="https://skillicons.dev/icons?i=ts&theme=dark" width="42" height="42" alt="TypeScript" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=js&theme=dark" width="42" height="42" alt="JavaScript" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=py&theme=dark" width="42" height="42" alt="Python" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=c&theme=dark" width="42" height="42" alt="C" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=cpp&theme=dark" width="42" height="42" alt="C++" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=go&theme=dark" width="42" height="42" alt="Go" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=bash&theme=dark" width="42" height="42" alt="Bash" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=powershell&theme=dark" width="42" height="42" alt="PowerShell" />
 </p>
 
-<br />
-
-### Frontend & Graphics
+### Frameworks, Data & Infrastructure
 
 <p>
-  <a href="#tech-stack" title="React — ████████░░ 78% (Bob, LataTea, Daayre.ai, Velo Agent)"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="44" height="44" alt="React" /></a>&nbsp;
-  <a href="#tech-stack" title="Next.js — ███████░░░ 70% (AlphaXGen, Dynamic QR, Enrique & Co.)"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="44" height="44" alt="Next.js" /></a>&nbsp;
-  <a href="#tech-stack" title="Vite — ███████░░░ 72% (Bob, LataTea, Daayre.ai, Interactive Portfolio)"><img src="https://skillicons.dev/icons?i=vite&theme=dark" width="44" height="44" alt="Vite" /></a>&nbsp;
-  <a href="#tech-stack" title="Tailwind CSS — ████████░░ 80% (AlphaXGen, LataTea, Dynamic QR, Daayre.ai)"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="44" height="44" alt="Tailwind CSS" /></a>&nbsp;
-  <a href="#tech-stack" title="Three.js / WebGL — █████░░░░░ 50% (OS-26 3D Storage Visualizer)"><img src="https://skillicons.dev/icons?i=threejs&theme=dark" width="44" height="44" alt="Three.js" /></a>&nbsp;
-  <a href="#tech-stack" title="HTML5 — ████████░░ 82% (Core Web & Canvas Platforms)"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="44" height="44" alt="HTML5" /></a>&nbsp;
-  <a href="#tech-stack" title="CSS3 — ████████░░ 80% (Custom Design Systems & Animations)"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="44" height="44" alt="CSS3" /></a>
+  <img src="https://skillicons.dev/icons?i=react&theme=dark" width="42" height="42" alt="React" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="42" height="42" alt="Next.js" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=vite&theme=dark" width="42" height="42" alt="Vite" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="42" height="42" alt="Tailwind CSS" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=threejs&theme=dark" width="42" height="42" alt="Three.js" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="42" height="42" alt="FastAPI" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=flask&theme=dark" width="42" height="42" alt="Flask" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="42" height="42" alt="Node.js" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=express&theme=dark" width="42" height="42" alt="Express.js" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="42" height="42" alt="PostgreSQL" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=supabase&theme=dark" width="42" height="42" alt="Supabase" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=sqlite&theme=dark" width="42" height="42" alt="SQLite" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=docker&theme=dark" width="42" height="42" alt="Docker" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=cloudflare&theme=dark" width="42" height="42" alt="Cloudflare" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=vercel&theme=dark" width="42" height="42" alt="Vercel" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=nginx&theme=dark" width="42" height="42" alt="Nginx" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=jenkins&theme=dark" width="42" height="42" alt="Jenkins" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=linux&theme=dark" width="42" height="42" alt="Linux" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=git&theme=dark" width="42" height="42" alt="Git" />
 </p>
-
-<br />
-
-### Backend, AI & Databases
-
-<p>
-  <a href="#tech-stack" title="FastAPI — ███████░░░ 68% (Bob Voice RAG, Capsule-v2, Re-Card)"><img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="44" height="44" alt="FastAPI" /></a>&nbsp;
-  <a href="#tech-stack" title="Flask — ████░░░░░░ 38% (ML & Python Web Microservices: Re-Card)"><img src="https://skillicons.dev/icons?i=flask&theme=dark" width="44" height="44" alt="Flask" /></a>&nbsp;
-  <a href="#tech-stack" title="Node.js — ██████░░░░ 60% (Chat-YO, LataTea CMS, Next.js APIs)"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="44" height="44" alt="Node.js" /></a>&nbsp;
-  <a href="#tech-stack" title="Express.js — █████░░░░░ 50% (REST & WebSocket Backends: Chat-YO)"><img src="https://skillicons.dev/icons?i=express&theme=dark" width="44" height="44" alt="Express.js" /></a>&nbsp;
-  <a href="#tech-stack" title="PostgreSQL — █████░░░░░ 52% (Capsule-v2 & Production Cloud DBs)"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="44" height="44" alt="PostgreSQL" /></a>&nbsp;
-  <a href="#tech-stack" title="Supabase — █████░░░░░ 48% (Interactive Portfolio & Auth/Analytics)"><img src="https://skillicons.dev/icons?i=supabase&theme=dark" width="44" height="44" alt="Supabase" /></a>&nbsp;
-  <a href="#tech-stack" title="SQLite — ██████░░░░ 62% (Capsule-v2, ANDA, Local State Stores)"><img src="https://skillicons.dev/icons?i=sqlite&theme=dark" width="44" height="44" alt="SQLite" /></a>
-</p>
-
-<br />
-
-### Cloud, DevOps & Tooling
-
-<p>
-  <a href="#tech-stack" title="Vercel — █████████░ 90% (10+ Live Production Deployments)"><img src="https://skillicons.dev/icons?i=vercel&theme=dark" width="44" height="44" alt="Vercel" /></a>&nbsp;
-  <a href="#tech-stack" title="Cloudflare — █████░░░░░ 45% (Edge Workers & Tunnels: ANDA, Capsule-v2)"><img src="https://skillicons.dev/icons?i=cloudflare&theme=dark" width="44" height="44" alt="Cloudflare" /></a>&nbsp;
-  <a href="#tech-stack" title="Docker — ███████░░░ 70% (Bob, ANDA, Capsule-v2, Re-Card, Enrique)"><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="44" height="44" alt="Docker" /></a>&nbsp;
-  <a href="#tech-stack" title="Nginx — ████░░░░░░ 40% (Reverse Proxy & Load Balancing: Capsule-v2)"><img src="https://skillicons.dev/icons?i=nginx&theme=dark" width="44" height="44" alt="Nginx" /></a>&nbsp;
-  <a href="#tech-stack" title="Jenkins — ████░░░░░░ 42% (CI/CD Pipeline Automation: Capsule, Capsule-v2)"><img src="https://skillicons.dev/icons?i=jenkins&theme=dark" width="44" height="44" alt="Jenkins" /></a>&nbsp;
-  <a href="#tech-stack" title="Git — ██████████ 98% (Daily Version Control Across 39+ Repos)"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="44" height="44" alt="Git" /></a>&nbsp;
-  <a href="#tech-stack" title="GitHub — ██████████ 98% (CI Workflows, Webhooks & Open Source)"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="44" height="44" alt="GitHub" /></a>&nbsp;
-  <a href="#tech-stack" title="Linux — ███████░░░ 70% (Container Runtimes, Fly.io & Cloud VMs)"><img src="https://skillicons.dev/icons?i=linux&theme=dark" width="44" height="44" alt="Linux" /></a>&nbsp;
-  <a href="#tech-stack" title="VS Code — ██████████ 95% (Primary Systems & Full-Stack IDE)"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="44" height="44" alt="VS Code" /></a>
-</p>
-
-<br />
 
 <div align="center">
-  <img src="./assets/tech_usage_chart.svg" alt="Overall Stack Distribution Across 39 Repositories" width="100%" />
+  <img src="./assets/tech_usage_chart.svg" alt="Language Distribution Across Repositories" width="100%" />
 </div>
 
-<br />
+---
 
-<img src="./assets/title_projects.svg" height="44" alt="Flagship Systems & Live Deployments" />
-
-<br />
+<img src="./assets/title_projects.svg" height="44" alt="Latest Projects" />
 
 <!-- LATEST_PROJECTS:START -->
 | Project | Description | Stack | Created |
 | :--- | :--- | :--- | :--- |
 | [**DAMRU**](https://github.com/PTejasKr/DAMRU) (★ 2) | Cross-platform CLI that checks and sets up a local Flagsmith dev environment, then proves it works by creating, evaluating, and deleting a real flag. | `JavaScript` | Nov 2026 |
 | [**Re-Card**](https://github.com/PTejasKr/Re-Card) | ML Research Paper | `JavaScript` | Nov 2026 |
-| [**ML-CLA3**](https://github.com/PTejasKr/ML-CLA3) | No description provided yet. | `Jupyter Notebook` | Nov 2026 |
+| [**ML-CLA3**](https://github.com/PTejasKr/ML-CLA3) | — | `Jupyter Notebook` | Nov 2026 |
 | [**OS-26**](https://github.com/PTejasKr/OS-26) | OS/26 // The Storage Algorithm Collection — Interactive 3D Hard Drive, LRU Memory Swap Workbench & ASCII Blueprints | `JavaScript` | Nov 2026 |
 | [**ANDA**](https://github.com/PTejasKr/ANDA) | FRIDAY like all in one butler for a lappy | `Python` | Oct 2026 |
 | [**alphaxgen**](https://github.com/PTejasKr/alphaxgen) | Clothing website for Print on Demand and bulk offering | `HTML` | Sep 2026 |
 <!-- LATEST_PROJECTS:END -->
 
-<br />
+---
 
 <img src="./assets/title_analytics.svg" height="44" alt="GitHub Analytics" />
-
-<br />
 
 <div align="center">
 
@@ -132,39 +99,6 @@
 
 <div align="center">
 
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=PTejasKr&theme=github_dark" alt="Top Languages" />
-
-</div>
-
-<br />
-
-<div align="center">
-
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PTejasKr&theme=github_dark" alt="Punyap Tejas Kumar's Contribution Graph" />
-
-</div>
-
-<br />
-
-<img src="./assets/title_interests.svg" height="44" alt="Engineering Interests" />
-
-<br />
-
-```text
-Systems & Kernel Simulation
-Low-Latency Retrieval Architectures
-Autonomous Agentic Infrastructure
-Distributed Task Queues & CI/CD
-Interactive WebGL / 3D Rendering
-Security & Edge Networking
-```
-
-<br />
-
----
-
-<div align="center">
-
-**Punyap Tejas Kumar** &nbsp;•&nbsp; <a href="https://interactive-portfolio-six-eta.vercel.app">Portfolio</a> &nbsp;•&nbsp; <a href="https://github.com/PTejasKr">GitHub</a> &nbsp;•&nbsp; <a href="mailto:punyaptejaskumar@gmail.com">Email</a>
 
 </div>
