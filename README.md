@@ -103,18 +103,16 @@
 
 <br />
 
-| Project | Domain | Stack | Live Deployment |
-|:---|:---|:---|:---|
-| **[OS-26](https://github.com/PTejasKr/OS-26)** | 3D Storage & Kernel Visualizer | Three.js, WebGL, Canvas, JS | [os26-tejaskp.vercel.app](https://os26-tejaskp.vercel.app) |
-| **[Bob](https://github.com/PTejasKr/Bob)** | Sub-150ms Voice RAG Pokédex | FastAPI, LanceDB, Groq, React 19 | [bob-pokedex.vercel.app](https://bob-pokedex.vercel.app) |
-| **[ANDA](https://github.com/PTejasKr/ANDA)** | Autonomous Desktop Daemon | Python, Go, Cloudflare, Docker | `Local / Fly.io` |
-| **[Capsule-v2](https://github.com/PTejasKr/Capsule-v2)** | CI/CD Changelog & PR Engine | FastAPI, Celery, Nginx, SQLite | [capsule-v2.vercel.app](https://capsule-v2.vercel.app) |
-| **[Re-Card](https://github.com/PTejasKr/Re-Card)** | Financial ML Document Parser | Python, Scikit-Learn, FastAPI | `Research / Docker` |
-| **[Chat-YO](https://github.com/PTejasKr/Chat-YO)** | Ephemeral TTC WebSocket Chat | TypeScript, WebSockets, Vite | `Self-Hosted` |
-| **[AlphaXGen](https://github.com/PTejasKr/alphaxgen)** | Print-on-Demand E-Commerce | Next.js, TypeScript, Tailwind | [alphaxgen.in](https://alphaxgen.in) |
-| **[LataTea](https://github.com/PTejasKr/LataTea)** | Corporate Brand Platform | React, Vite, TypeScript | [latatea.vercel.app](https://latatea.vercel.app) |
-| **[Daayre.ai](https://github.com/PTejasKr/Daayre.ai)** | Legal Document Workspace | React, TypeScript, Convex DB | [daayre-ai.vercel.app](https://daayre-ai.vercel.app) |
-| **[Dynamic QR](https://github.com/PTejasKr/dynamic_qr)** | Dynamic QR & Analytics | Next.js 16, TypeScript, Tailwind | [dynamic-qr-opal.vercel.app](https://dynamic-qr-opal.vercel.app) |
+<!-- LATEST_PROJECTS:START -->
+| Project | Description | Stack | Created |
+| :--- | :--- | :--- | :--- |
+| [**DAMRU**](https://github.com/PTejasKr/DAMRU) (★ 2) | Cross-platform CLI that checks and sets up a local Flagsmith dev environment, then proves it works by creating, evaluating, and deleting a real flag. | `JavaScript` | Nov 2026 |
+| [**Re-Card**](https://github.com/PTejasKr/Re-Card) | ML Research Paper | `JavaScript` | Nov 2026 |
+| [**ML-CLA3**](https://github.com/PTejasKr/ML-CLA3) | No description provided yet. | `Jupyter Notebook` | Nov 2026 |
+| [**OS-26**](https://github.com/PTejasKr/OS-26) | OS/26 // The Storage Algorithm Collection — Interactive 3D Hard Drive, LRU Memory Swap Workbench & ASCII Blueprints | `JavaScript` | Nov 2026 |
+| [**ANDA**](https://github.com/PTejasKr/ANDA) | FRIDAY like all in one butler for a lappy | `Python` | Oct 2026 |
+| [**alphaxgen**](https://github.com/PTejasKr/alphaxgen) | Clothing website for Print on Demand and bulk offering | `HTML` | Sep 2026 |
+<!-- LATEST_PROJECTS:END -->
 
 <br />
 
@@ -124,7 +122,7 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=PTejasKr&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" alt="GitHub Stats" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=PTejasKr&theme=github_dark" alt="GitHub Stats" />
 &nbsp;&nbsp;
 <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=PTejasKr&hide_border=true&theme=github-dark-blue" alt="GitHub Streak" />
 
@@ -134,7 +132,7 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PTejasKr&layout=compact&hide_border=true&theme=transparent" alt="Top Languages" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=PTejasKr&theme=github_dark" alt="Top Languages" />
 
 </div>
 
@@ -142,7 +140,7 @@
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=PTejasKr&custom_title=Punyap%20Tejas%20Kumar%27s%20Contribution%20Graph&bg_color=0d1117&color=8b949e&line=58a6ff&point=f0f6fc&area=false&hide_border=true&radius=0" alt="Punyap Tejas Kumar's Contribution Line Graph" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PTejasKr&theme=github_dark" alt="Punyap Tejas Kumar's Contribution Graph" />
 
 </div>
 
