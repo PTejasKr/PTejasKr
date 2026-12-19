@@ -75,12 +75,12 @@
 <!-- LATEST_PROJECTS:START -->
 | Project | Description | Stack | Created |
 | :--- | :--- | :--- | :--- |
+| [**Knit**](https://github.com/PTejasKr/Knit) | Basically a better video generator skill for AI - MCP's | `Python` | Dec 2026 |
 | [**Vrithhi**](https://github.com/PTejasKr/Vrithhi) | Vritthi: AI-assisted job discovery, active-tab capture, Excel HR/deadline reporting, and strict UTC token budget guard. | `JavaScript` | Dec 2026 |
 | [**DAMRU**](https://github.com/PTejasKr/DAMRU) (★ 3) | Cross-platform CLI that checks and sets up a local Flagsmith dev environment, then proves it works by creating, evaluating, and deleting a real flag. | `JavaScript` | Nov 2026 |
 | [**Re-Card**](https://github.com/PTejasKr/Re-Card) | ML Research Paper | `JavaScript` | Nov 2026 |
 | [**ML-CLA3**](https://github.com/PTejasKr/ML-CLA3) | — | `Jupyter Notebook` | Nov 2026 |
 | [**OS-26**](https://github.com/PTejasKr/OS-26) | OS/26 // The Storage Algorithm Collection — Interactive 3D Hard Drive, LRU Memory Swap Workbench & ASCII Blueprints | `JavaScript` | Nov 2026 |
-| [**ANDA**](https://github.com/PTejasKr/ANDA) | FRIDAY like all in one butler for a lappy | `Python` | Oct 2026 |
 <!-- LATEST_PROJECTS:END -->
 
 ---
